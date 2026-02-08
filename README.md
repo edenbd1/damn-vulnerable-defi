@@ -24,6 +24,8 @@
 
 > **Important**: Do not use the global `--fork-url` flag. Challenges that need mainnet forking handle it themselves via `vm.createSelectFork`.
 
+![forgetest](image.png)
+![frogetest2](image-1.png)
 ## Results: 36/36 PASS
 
 | # | Challenge | Status |
